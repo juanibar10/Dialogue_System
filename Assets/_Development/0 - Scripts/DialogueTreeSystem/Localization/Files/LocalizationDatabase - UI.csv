@@ -1,0 +1,94 @@
+key	character	duration	en	es	ca	de	eu	fr	hi	it	ja	ko	pt	zh
+_LANG_INT_	0	-1,00	English	Spanish	Catalan	German	Basque	French	Hindi	Italian	Japanese	Korean	Portuguese	Chinese
+_LANG_LOC_	0	-1,00	English	Español	Català	Deutsch	Euskara	Français	हिंदी	Italiano	日本	한국인	Português	中文
+ENGLISH	0	-1,00	English	Ingles	Anglès	Englisch	Ingeles	Anglais	अंग्रेज़ी	Inglese	英語	영어	Inglês	英语
+SPANISH	0	-1,00	Spanish	Español	Espanyol	Spanisch	Ek	Espagnol	स्पैनिश	spagnolo	スペイン語	스페인의	Espanhol	西班牙语
+CATALAN	0	-1,00	Catalan	Catalan	Calalana	katalanisch	Katalan	catalan	कातालान	catalano	カタロニア	카탈로니아 사람	catalão	加泰罗尼亚
+GERMAN	0	-1,00	German	Aleman	Alemany	Deutsch	Alemana	Allemand	जर्मन	Tedesco	ドイツ人	독일 사람	Alemão	德语
+BASQUE	0	-1,00	Basque	Euskera	Basca	baskisch	Euskara	Basque	बस्क	Basco	バスク	바스크 사람	Basco	巴斯克
+FRENCH	0	-1,00	French	Frances	Francès	Französisch	Frantsesa	Français	फ्रांसीसी	francese	フランス語	프랑스 국민	Francês	法语
+HINDI	0	-1,00	Hindi	Hindi	Hindio	Hindi	Hari	hindi	हिंदी	hindi	ヒンディー語	힌디 어	hindi	印地语
+ITALIAN	0	-1,00	Italian	Italiano	Italià	Italienisch	Italiko	italien	इतालवी	Italiano	イタリアの	이탈리아 사람	italiano	意大利人
+JAPANESE	0	-1,00	Japanese	Japones	Japonès	japanisch	Japia	Japonais	जापानी	giapponese	日本語	일본어	japonês	日本人
+KOREAN	0	-1,00	Korean	Coreano	Coreà	Koreanisch	Korore	coréen	कोरियाई	coreano	韓国語	한국인	coreano	韩国人
+PORTUGUESE	0	-1,00	Portuguese	Portugues	Portuguès	Portugiesisch	Agogunera	Portugais	पुर्तगाली	portoghese	ポルトガル語	포르투갈 인	Português	葡萄牙语
+CHINESE	0	-1,00	Chinese	Chino	Xinès	Chinesisch	Txinatihar	Chinois	चीनी	Cinese	中国語	중국인	chinês	中国人
+CONTROLS_GAMEPAD_FLASHLIGHT	0	-1,00	Flashlight	Linterna	Flash	Taschenlampe	Linterna	Lampe de poche	टॉर्च	Torcia elettrica	懐中電灯	플래시	Lanterna	手电筒
+CONTROLS_GAMEPAD_INTERACT	0	-1,00	Interact	Interactuar	Actuar recíprocament	Interagieren	Elkarrekin eragin	Interagir	इंटरैक्ट करना	Interagire	交流する	상호 작용하십시오	Interagir	相互影响
+CONTROLS_GAMEPAD_JUMP	0	-1,00	Jump	Saltar	Saltar	Springen	Salto egin	Saut	कूदना	Salto	ジャンプ	도약	Pular	跳
+CONTROLS_GAMEPAD_LOOK	0	-1,00	Look	Mirar	Aspecte	Suchen	Miatu	Regarder	देखना	Aspetto	見て	바라보다	Olhar	看
+CONTROLS_GAMEPAD_MOVE	0	-1,00	Move	Desplazarse	Moure	Bewegen	Kokatu	Se déplacer	कदम	Mossa	動く	이동하다	Mover	移动
+CONTROLS_GAMEPAD_NEXTPAGE	0	-1,00	Next page	Página siguiente	Pàgina següent	Nächste Seite	Hurrengo orria	Page suivante	अगला पृष्ठ	Pagina successiva	次のページ	다음 페이지	Próxima página	下一页
+CONTROLS_GAMEPAD_NOTEBOOK	0	-1,00	Notebook	Cuaderno	Quadern	Notizbuch	Koaderno	Carnet de notes	स्मरण पुस्तक	Taccuino	ノート	공책	Caderno	笔记本
+CONTROLS_GAMEPAD_PREVIOUSPAGE	0	-1,00	Previous page	Página anterior	Pàgina anterior	Vorherige Seite	Aurreko orria	Page précédente	पिछला पृष्ठ	Pagina precedente	前のページ	이전 페이지	Página anterior	上一页
+CONTROLS_GAMEPAD_SPRINT	0	-1,00	Sprint	Correr	Esprint	Sprint	Esprimin	Sprint	पूरे वेग से दौड़ना	Sprint	スプリント	스프린트	Corrida	短跑
+CONTROLS_KEYBOARD_FLASHLIGHT	0	-1,00	Flashlight	Linterna	Flash	Taschenlampe	Linterna	Lampe de poche	टॉर्च	Torcia elettrica	懐中電灯	플래시	Lanterna	手电筒
+CONTROLS_KEYBOARD_INTERACT	0	-1,00	Interact	Interactuar	Actuar recíprocament	Interagieren	Elkarrekin eragin	Interagir	इंटरैक्ट करना	Interagire	交流する	상호 작용하십시오	Interagir	相互影响
+CONTROLS_KEYBOARD_JUMP	0	-1,00	Jump	Saltar	Saltar	Springen	Salto egin	Saut	कूदना	Salto	ジャンプ	도약	Pular	跳
+CONTROLS_KEYBOARD_MOVE	0	-1,00	Move	Desplazarse	Moure	Bewegen	Kokatu	Se déplacer	कदम	Mossa	動く	이동하다	Mover	移动
+CONTROLS_KEYBOARD_NEXTPAGE	0	-1,00	Next page	Página siguiente	Pàgina següent	Nächste Seite	Hurrengo orria	Page suivante	अगला पृष्ठ	Pagina successiva	次のページ	다음 페이지	Próxima página	下一页
+CONTROLS_KEYBOARD_NOTEBOOK	0	-1,00	Notebook	Cuaderno	Quadern	Notizbuch	Koaderno	Carnet de notes	स्मरण पुस्तक	Taccuino	ノート	공책	Caderno	笔记本
+CONTROLS_KEYBOARD_PREVIOUSPAGE	0	-1,00	Previous page	Página anterior	Pàgina anterior	Vorherige Seite	Aurreko orria	Page précédente	पिछला पृष्ठ	Pagina precedente	前のページ	이전 페이지	Página anterior	上一页
+CONTROLS_KEYBOARD_SPRINT	0	-1,00	Sprint	Correr	Esprint	Sprint	Esprimin	Sprint	पूरे वेग से दौड़ना	Sprint	スプリント	스프린트	Corrida	短跑
+MENU_APPLY	0	-1,00	Apply	Aplicar	Aplicar -se	Anwenden	Atxiki	Appliquer	आवेदन करना	Fare domanda a	適用する	적용하다	Aplicar	申请
+MENU_BACK	0	-1,00	Back	Volver	esquena	Zurück	Bizkar	Dos	पीछे	Indietro	戻る	뒤쪽에	Voltar	后退
+MENU_CONFIRMATION_CONTINUEGAME	0	-1,00	Continue your journey from Slot #{0}?	¿Continuar el viaje de la Ranura #{0}?	Continuar el viatge des de la ranura #{0}?	Setzen Sie Ihre Reise vom Slot #{0} fort?	Jarraitu zure bidaia # {0} zirrikitutik?	Continuez votre voyage à partir de l'emplacement # {0}?	स्लॉट #{0} से अपनी यात्रा जारी रखें?	Continua il tuo viaggio dalla slot #{0}?	スロット＃{0}から旅を続けますか？	슬롯 #{0}에서 여행을 계속 하시겠습니까?	Continue sua jornada do slot #{0}?	继续您从插槽＃{0}的旅程？
+MENU_CONFIRMATION_DELETEGAME	0	-1,00	The Slot #{0} already has a started journey. Do you wish to delete it beforehand?	La Ranura #{0} ya tiene un viaje en curso. ¿Desea eliminarlo antes de continuar?	La ranura #{0} ja té un viatge iniciat. Voleu suprimir -lo abans?	Der Steckplatz #{0} hat bereits eine begonnene Reise. Möchten Sie es vorher löschen?	# {0} zirrikituak hasitako bidaia du dagoeneko. Aurretik ezabatu nahi al duzu?	Le slot # {0} a déjà un voyage démarré. Souhaitez-vous le supprimer à l'avance?	स्लॉट #{0} पहले से ही एक शुरुआत यात्रा है। क्या आप इसे पहले से हटाना चाहते हैं?	Lo slot #{0} ha già un viaggio iniziato. Desideri eliminarlo in anticipo?	スロット＃{0}にはすでに開始された旅があります。事前に削除したいですか？	슬롯 #{0}에는 이미 시작된 여행이 있습니다. 미리 삭제 하시겠습니까?	O slot #{0} já tem uma jornada de início. Deseja excluí -lo de antemão?	插槽＃{0}已经有了一个开始旅程。您想事先删除它吗？
+MENU_CONFIRMATION_LOADGAME	0	-1,00	Continue your journey from Slot #{0}?	¿Continuar el viaje de la Ranura #{0}?	Continuar el viatge des de la ranura #{0}?	Setzen Sie Ihre Reise vom Slot #{0} fort?	Jarraitu zure bidaia # {0} zirrikitutik?	Continuez votre voyage à partir de l'emplacement # {0}?	स्लॉट #{0} से अपनी यात्रा जारी रखें?	Continua il tuo viaggio dalla slot #{0}?	スロット＃{0}から旅を続けますか？	슬롯 #{0}에서 여행을 계속 하시겠습니까?	Continue sua jornada do slot #{0}?	继续您从插槽＃{0}的旅程？
+MENU_CONFIRMATION_MAINMENU	0	-1,00	Return to the Main Menu?	¿Volver al Menú Principal?	Tornar al menú principal?	Zurück zum Hauptmenü?	Itzuli menu nagusira?	Revenez au menu principal?	मुख्य मेनू पर लौटें?	Tornare al menu principale?	メインメニューに戻りますか？	메인 메뉴로 돌아가시겠습니까?	Retorne ao menu principal?	返回主菜单？
+MENU_CONFIRMATION_NEWGAME	0	-1,00	Begin a new journey in Slot #{0}?	¿Comenzar un nuevo viaje en la Ranura #{0}?	Comenceu un nou viatge a la ranura #{0}?	Beginnen Sie eine neue Reise im Slot #{0}?	Hasi bidaia berria # {0} zirrikituetan?	Commencez un nouveau voyage dans l'emplacement # {0}?	स्लॉट #{0} में एक नई यात्रा शुरू करें?	Inizia un nuovo viaggio in slot #{0}?	スロット＃{0}で新しい旅を始めますか？	슬롯 #{0}에서 새로운 여행을 시작 하시겠습니까?	Comece uma nova jornada no slot #{0}?	在插槽＃{0}中开始新的旅程？
+MENU_CONFIRMATION_QUIT	0	-1,00	Do you really wish to quit?	¿Realmente desea salir?	Realment voleu deixar de fumar?	Möchten Sie wirklich aufhören?	Benetan irten nahi al duzu?	Souhaitez-vous vraiment arrêter?	क्या आप वास्तव में छोड़ना चाहते हैं?	Desideri davvero smettere?	本当にやめたいですか？	당신은 정말로 그만두고 싶습니까?	Você realmente deseja desistir?	你真的想辞职吗？
+MENU_CONTINUEGAME	0	-1,00	Continue	Continuar	Continuar	Weitermachen	Jarraitu	Continuer	जारी रखना	Continua	続く	계속하다	Continuar	继续
+MENU_CREDITS	0	-1,00	Credits	Créditos	Crèdits	Credits	Kreditu	Crédits	क्रेडिट	Crediti	クレジット	크레딧	Créditos	学分
+MENU_FIELD_ANTIALIASING	0	-1,00	Antialiasing	Suavizado de bordes	Antialiasing	Kantenglättung	Antialiasing	Anti crénelage	उपघटन प्रतिरोधी	Anti aliasing	アンチエイリアシング	안티 앨리어싱	Antialiasing	抗质量
+MENU_FIELD_ENABLEHEADBOBBING	0	-1,00	Enable head bobbing	Activar el movimiento de la cabeza	Activa el Bobbing de capçalera	Kopf wecken	Gaitu burua bobbing	Activer la tête à la tête	सिर बोबिंग सक्षम करें	Abilita la testa bobbing	ヘッドボビングを有効にします	헤드 밥을 활성화합니다	Ative a cabeça balançando	启用头部摇动
+MENU_FIELD_ENABLEHINTS	0	-1,00	Enable hints	Activar las pistas	Activa els suggeriments	Tipps aktivieren	Gaitu aholkuak	Activer les conseils	संकेत सक्षम करें	Abilita suggerimenti	ヒントを有効にします	힌트를 활성화합니다	Ativar dicas	启用提示
+MENU_FIELD_ENVIRONMENTVOLUME	0	-1,00	Environment volume	Volumen del entorno	Volum d’entorn	Umgebungsvolumen	Ingurumenaren bolumena	Volume de l'environnement	पर्यावरण मात्रा	Volume dell'ambiente	環境量	환경 볼륨	Volume de ambiente	环境量
+MENU_FIELD_FOV	0	-1,00	Field of View	Campo de visión	Camp de visió	Sichtfeld	Ikuspegi eremua	Champ de vision	देखने के क्षेत्र	Campo visivo	視野	시야	Campo de visão	视场
+MENU_FIELD_FULLSCREENMODE	0	-1,00	Full screen mode	Modo pantalla completa	Mode de pantalla completa	Vollbildmodus	Pantaila osoa modua	Mode plein écran	पूर्ण स्क्रीन मोड	Modalità schermo intero	フルスクリーンモード	전체 화면으로보기	Modo tela cheia	全屏模式
+MENU_FIELD_INVERTX	0	-1,00	Invert X	Invertir X	Inverteix x	Invert x	Invert x	Inverser x	उल्टा एक्स	Invertito x	反転x	반전 x	Inverter x	倒x
+MENU_FIELD_CURSORALWAYSVISIBLE	0	-1,00	Cursor always visible	Cursor siempre visible	El cursor sempre visible	Cursor immer sichtbar	Kurtsorea beti ikusgai	Curseur toujours visible	कर्सर हमेशा दिखाई देता है	Cursore sempre visibile	常に見えるカーソル	커서는 항상 보입니다	Cursor sempre visível	光标总是可见的
+MENU_FIELD_INVERTY	0	-1,00	Invert Y	Invertir Y	Invertit y	Invert y	Invert y	Inverser	उल्टा y	Invertito y	yを反転します	반전 y	Inverter y	倒y
+MENU_FIELD_MASTERVOLUME	0	-1,00	Master volume	Volumen principal	Volum de domini	Meistervolumen	Bolumen maisua	Volume principal	मूल संस्करण	Volume principale	マスターボリューム	마스터 볼륨	Volume principal	主音量
+MENU_FIELD_MUSICVOLUME	0	-1,00	Music volume	Volumen de la música	Volum de música	Musiklautstärke	Musika bolumena	Volume de la musique	संगीत की आवाज	Volume della musica	音楽のボリューム	음악 볼륨	Volume da música	音乐卷
+MENU_FIELD_QUALITY	0	-1,00	Quality level	Nivel de calidad	Nivell de qualitat	Qualitätslevel	Kalitate maila	Niveau de qualité	गुणवत्ता के स्तर	Livello di qualità	品質レベル	품질 수준	Nível de qualidade	质量水平
+MENU_FIELD_REFRESHRATE	0	-1,00	Refresh rate	Tasa de refresco	Freqüència d'actualització	Aktualisierungsrate	Freskatu tasa	Fréquence de rafraîchissement	ताज़ा दर	Frequenza di aggiornamento	リフレッシュレート	새로 고침 속도	Taxa de atualização	刷新率
+MENU_FIELD_RESOLUTION	0	-1,00	Screen resolution	Resolución de pantalla	Resolució de la pantalla	Bildschirmauflösung	Pantailaren bereizmena	Résolution d'écran	स्क्रीन संकल्प	Risoluzione dello schermo	画面の解像度	화면 해상도	Resolução da tela	屏幕分辨率
+MENU_FIELD_SENSIBILITY	0	-1,00	Sensibility	Sensibilidad	Sensibilitat	Sensibilität	Sentikortasun	Sensibilité	संवेदनशीलता	Sensibilità	感性	감수성	Sensibilidade	感性
+MENU_FIELD_SMOOTHNESS	0	-1,00	Smoothness	Suavidad	Suavitat	Glätte	Leuntasun	Douceur	चिकनाई	La levigatezza	滑らかさ	부드러움	Suavidade	平滑度
+MENU_FIELD_SOUNDVOLUME	0	-1,00	Sound volume	Volumen del sonido	Volum de so	Lautstärke	Soinuaren bolumena	Volume sonore	ध्वनि आवाज़	Volume del suono	音量	음량	Volume de som	声音音量
+MENU_FIELD_VOICEVOLUME	0	-1,00	Voice volume	Volumen de la voz	Volum de veu	Stimmen Lautstärke	Ahotsaren bolumena	Volume vocal	आवाज की मात्रा	Volume vocale	音声ボリューム	음성 볼륨	Volume de voz	语音音量
+MENU_LANGUAGE	0	-1,00	Language	Idioma	Llenguatge	Sprache	Mintzaira	Langue	भाषा	Lingua	言語	언어	Linguagem	语言
+MENU_LOADGAME	0	-1,00	Load Game	Cargar partida	Carregar el joc	Spiel laden	Karga jokoa	Chargement du jeu	खेल लोड करें	Carica gioco	ロードゲーム	로드 게임	Carregar jogo	加载游戏
+MENU_NEWGAME	0	-1,00	New Game	Nueva partida	Nou joc	Neues Spiel	Joko berria	Nouveau jeu	नया खेल	Nuovo gioco	新しいゲーム	새로운 게임	Novo jogo	新游戏
+MENU_NO	0	-1,00	No	No	No	NEIN	Ez-	Non	नहीं	NO	いいえ	아니요	Não	不
+MENU_QUIT	0	-1,00	Quit	Salir	Abandonar	Aufhören	Laga	Quitter	छोड़ना	Esentato	やめる	그만두다	Desistir	辞职
+MENU_SCREEN_ENABLEHINTS	0	-1,00	Enable story hints?<br>(You can toggle them at any time.)	¿Activar pistas de la historia?<br>(Puedes activarlas en cualquier momento.)	Activa els suggeriments de la història? <br> (podeu canviar -los en qualsevol moment.)	Aktivieren Sie Story -Hinweise? <br> (Sie können sie jederzeit umschalten.)	Gaitu istorioaren aholkuak? <br> (edozein unetan txandakatu ditzakezu.)	Activer les indices de l'histoire? <br> (Vous pouvez les basculer à tout moment.)	कहानी संकेत सक्षम करें? <br> (आप उन्हें किसी भी समय टॉगल कर सकते हैं।)	Abilita i suggerimenti per la storia? <br> (puoi attivarli in qualsiasi momento.)	ストーリーのヒントを有効にしますか？<br>（いつでも切り替えることができます。）	스토리 힌트를 활성화합니까? <br> (언제든지 전환 할 수 있습니다.)	Ativar dicas de história? <br> (Você pode alterá -las a qualquer momento.)	启用故事提示？<br>（您可以随时切换它们。）
+MENU_SETTINGS	0	-1,00	Settings	Configuración	Configuració	Einstellungen	Ezarpen	Paramètres	समायोजन	Impostazioni	設定	설정	Configurações	设置
+MENU_SLOT_DATETIMESAVED	0	-1,00	Saved on<br>{0}	Guardado el<br>{0}	Desat a <br> {0}	Gespeichert auf <br> {0}	Gordeta {0}	Enregistré sur <br> {0}	<br> {0} पर सहेजा गया	Salvato su <br> {0}	<br> {0}に保存されます	<br> {0} 저장	Salvo em <br> {0}	保存在<br> {0}上
+MENU_SLOT_DISTANCEWALKED	0	-1,00	Walked {0}km	Caminados {0}km	Caminat {0} km	Ging {0} km	Ibili {0} km	Marche {0} km	चला गया {0} किमी	Camminava {0} km	{0} km歩いた	{0} km을 걸었습니다	Caminhou {0} km	步行{0} km
+MENU_SLOT_TIMESPENT	0	-1,00	Played for {0}	Jugado durante {0}	Jugat per {0}	Gespielt für {0}	{0} jokatu zen	Joué pour {0}	{0} के लिए खेला गया	Suonato per {0}	{0}でプレイ	{0}에서 플레이	Jogado por {0}	为{0}效力
+MENU_SLOT_UNUSED	0	-1,00	Empty Slot #{0}	Ranura #{0} vacía	Ranura buida #{0}	Leerer Slot #{0}	# {0} zirrikitu hutsa	Emplacement vide # {0}	खाली स्लॉट #{0}	Slot vuoto #{0}	空のスロット＃{0}	빈 슬롯 #{0}	Slot vazio #{0}	空插槽＃{0}
+MENU_SLOT_USED	0	-1,00	Slot #{0}	Ranura #{0}	Ranura #{0}	Slot #{0}	# {0} zirrikitua	Slot # {0}	स्लॉट #{0}	Slot #{0}	スロット＃{0}	슬롯 #{0}	Slot #{0}	插槽＃{0}
+MENU_TITLE_AUDIO	0	-1,00	Audio	Audio	Àudio	Audio	Audio	l'audio	ऑडियो	Audio	オーディオ	오디오	Áudio	声音的
+MENU_TITLE_GAMEPLAY	0	-1,00	Gameplay	Jugabilidad	Joc	Spielweise	Jokatzea	Gameplay	गेमप्ले	Gameplay	ゲームプレイ	게임 플레이	Jogabilidade	游戏玩法
+MENU_TITLE_GRAPHICS	0	-1,00	Graphics	Gráficos	Gràfics	Grafik	Grafikoak	Graphique	GRAPHICS	Grafica	グラフィックス	제도법	Gráficos	图形
+MENU_WEBSITE	0	-1,00	Website	Sitio web	Lloc web	Webseite	Ordeinu	Site web	वेबसाइट	Sito web	Webサイト	웹 사이트	Local na rede Internet	网站
+MENU_YES	0	-1,00	Yes	Sí	Sí	Ja	Bai	Oui	हाँ	SÌ	はい	예	Sim	是的
+NOTEBOOK_APPLYANDSAVE	0	-1,00	Apply and Save	Aplicar y Guardar	Aplicar i desar	Bewerben und sparen	Aplikatu eta Gorde	Appliquer et économiser	आवेदन करें और सहेजें	Applica e salva	適用して保存します	적용하고 저장하십시오	Aplique e salve	申请并保存
+NOTEBOOK_FIELD_ENABLEHEADBOBBING	0	-1,00	Enable head bobbing	Activar el balanceo de la cabeza	Activa el Bobbing de capçalera	Kopf wecken	Gaitu burua bobbing	Activer la tête à la tête	सिर बोबिंग सक्षम करें	Abilita la testa bobbing	ヘッドボビングを有効にします	헤드 밥을 활성화합니다	Ative a cabeça balançando	启用头部摇动
+NOTEBOOK_FIELD_ENABLEHINTS	0	-1,00	Enable hints	Activar las pistas	Activa els suggeriments	Tipps aktivieren	Gaitu aholkuak	Activer les conseils	संकेत सक्षम करें	Abilita suggerimenti	ヒントを有効にします	힌트를 활성화합니다	Ativar dicas	启用提示
+NOTEBOOK_FIELD_ENVIRONMENTVOLUME	0	-1,00	Environment volume	Volumen del entorno	Volum d’entorn	Umgebungsvolumen	Ingurumenaren bolumena	Volume de l'environnement	पर्यावरण मात्रा	Volume dell'ambiente	環境量	환경 볼륨	Volume de ambiente	环境量
+NOTEBOOK_FIELD_FOV	0	-1,00	Field of View	Campo de visión	Camp de visió	Sichtfeld	Ikuspegi eremua	Champ de vision	देखने के क्षेत्र	Campo visivo	視野	시야	Campo de visão	视场
+NOTEBOOK_FIELD_CURSORALWAYSVISIBLE	0	-1,00	Cursor always visible	Cursor siempre visible	El cursor sempre visible	Cursor immer sichtbar	Kurtsorea beti ikusgai	Curseur toujours visible	कर्सर हमेशा दिखाई देता है	Cursore sempre visibile	常に見えるカーソル	커서는 항상 보입니다	Cursor sempre visível	光标总是可见的
+NOTEBOOK_FIELD_INVERTX	0	-1,00	Invert X	Invertir X	Inverteix x	Invert x	Invert x	Inverser x	उल्टा एक्स	Invertito x	反転x	반전 x	Inverter x	倒x
+NOTEBOOK_FIELD_INVERTY	0	-1,00	Invert Y	Invertir Y	Invertit y	Invert y	Invert y	Inverser	उल्टा y	Invertito y	yを反転します	반전 y	Inverter y	倒y
+NOTEBOOK_FIELD_MASTERVOLUME	0	-1,00	Master volume	Volumen principal	Volum de domini	Meistervolumen	Bolumen maisua	Volume principal	मूल संस्करण	Volume principale	マスターボリューム	마스터 볼륨	Volume principal	主音量
+NOTEBOOK_FIELD_MUSICVOLUME	0	-1,00	Music volume	Volumen de la música	Volum de música	Musiklautstärke	Musika bolumena	Volume de la musique	संगीत की आवाज	Volume della musica	音楽のボリューム	음악 볼륨	Volume da música	音乐卷
+NOTEBOOK_FIELD_SENSIBILITY	0	-1,00	Sensibility	Sensibilidad	Sensibilitat	Sensibilität	Sentikortasun	Sensibilité	संवेदनशीलता	Sensibilità	感性	감수성	Sensibilidade	感性
+NOTEBOOK_FIELD_SMOOTHNESS	0	-1,00	Smoothness	Suavidad	Suavitat	Glätte	Leuntasun	Douceur	चिकनाई	La levigatezza	滑らかさ	부드러움	Suavidade	平滑度
+NOTEBOOK_FIELD_SOUNDVOLUME	0	-1,00	Sound volume	Volumen del sonido	Volum de so	Lautstärke	Soinuaren bolumena	Volume sonore	ध्वनि आवाज़	Volume del suono	音量	음량	Volume de som	声音音量
+NOTEBOOK_FIELD_VOICEVOLUME	0	-1,00	Voice volume	Volumen de la voz	Volum de veu	Stimmen Lautstärke	Ahotsaren bolumena	Volume vocal	आवाज की मात्रा	Volume vocale	音声ボリューム	음성 볼륨	Volume de voz	语音音量
+NOTEBOOK_MAINMENU	0	-1,00	Main Menu	Menú Principal	Menú principal	Hauptmenü	Menu nagusia	Menu principal	मुख्य मेन्यू	Menu principale	メインメニュー	메인 메뉴	Menu principal	主菜单
+NOTEBOOK_QUIT	0	-1,00	Quit	Salir	Abandonar	Aufhören	Laga	Quitter	छोड़ना	Esentato	やめる	그만두다	Desistir	辞职
+NOTEBOOK_RESUME	0	-1,00	Resume	Reanudar	Resum	Wieder aufnehmen	Jarraitu	CV	फिर शुरू करना	Riprendere	再開する	재개하다	Retomar	恢复

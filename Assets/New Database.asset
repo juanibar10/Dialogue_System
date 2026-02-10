@@ -1,0 +1,1054 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8782774672677055924
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: def2cc339ab14d0ab1bb540647374f1b, type: 3}
+  m_Name: EventNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes:
+  - {fileID: 4668531477861412163}
+  ports:
+  - rid: 7145037027327606855
+  - rid: 7145037027327606856
+  - rid: 7145037027327606857
+  - rid: 7145037027327606858
+  - rid: 7145037027327606859
+  started: 0
+  guid: f3fac0586f171d6419f4c7c206445bd7
+  position: {x: 0, y: 0}
+  eventTime: 1
+  delayTime: 0
+  dialogueEvent: {fileID: 0}
+  _duration: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 7145037027327606855
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Input
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 1
+        connections: []
+    - rid: 7145037027327606856
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Time
+          portType:
+            m_Name: Single
+            m_AssemblyQualifiedName: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606857
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Delay Time
+          portType:
+            m_Name: Single
+            m_AssemblyQualifiedName: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606858
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Event
+          portType:
+            m_Name: DialogueEvent
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.DialogueEvent, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606859
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Output
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+--- !u!114 &-7614799825491107264
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cce32d62fee447c2a0ee7234c04e6b49, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue_System.Nodes.RootNode
+  state: 0
+  debugState: 0
+  container: {fileID: 3086244444545453170}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes: []
+  ports:
+  - rid: 8922254519554539548
+  started: 0
+  guid: 24c1c6b37820e3a41ab8e5c8d3ad97d0
+  position: {x: 411.93146, y: 336.08002}
+  references:
+    version: 2
+    RefIds:
+    - rid: 8922254519554539548
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Output
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+--- !u!114 &-6491357557694722815
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce9dde1502af416b97d29b5e59677ef9, type: 3}
+  m_Name: BooleanNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes:
+  - {fileID: 4668531477861412163}
+  ports:
+  - rid: 7145037027327606861
+  started: 0
+  guid: e759b86bf0b189e41820188f0f4e0691
+  position: {x: 0, y: 0}
+  value: 0
+  data: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 7145037027327606861
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Value
+          portType:
+            m_Name: Boolean
+            m_AssemblyQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 1
+          capacity: 1
+        connections: []
+--- !u!114 &-6466570201124606277
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f31d0a69bb442be8b2a6f4b77666961, type: 3}
+  m_Name: DialogueNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 0
+  showPrivateData: 0
+  connectedNodes: []
+  ports: []
+  started: 0
+  guid: 7b6fc0379a80dac45bf99b1661f0e8c8
+  position: {x: 0, y: 0}
+  key: application/vnd.unity.graphview.elements a5201788-71eb-40fd-b9b3-2725827bffe4,d27087b5-0b05-41ff-9998-3be61da284cf,aeff60a7-40b0-406d-aae8-4196d24bf125,e16d1bc6b6af6e242be07628f5f9224d,43f3265915610da4ea1d50292d0c9cee,e766358877e837e4ca9720de9802226b
+  line: 
+  character: {fileID: 0}
+  isBark: 0
+  choices: []
+  lineRead: 0
+  isChoice: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f1a40a10a2e4e12b026efe7481afe49, type: 3}
+  m_Name: New Database
+  m_EditorClassIdentifier: 
+  dialogues:
+  - {fileID: 2759386868945767367}
+  - {fileID: 3086244444545453170}
+  activeDialogue: {fileID: 2759386868945767367}
+--- !u!114 &371008015155727000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce9dde1502af416b97d29b5e59677ef9, type: 3}
+  m_Name: BooleanNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes: []
+  ports:
+  - rid: 7145037027327606849
+  started: 0
+  guid: 4b7c0db501e451f4bbc7839c62eebe5a
+  position: {x: 0, y: 0}
+  value: 0
+  data: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 7145037027327606849
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Value
+          portType:
+            m_Name: Boolean
+            m_AssemblyQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 1
+          capacity: 1
+        connections: []
+--- !u!114 &1410872284682775592
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 209f6dd98cfc421cba4bb6cadeced0d7, type: 3}
+  m_Name: BranchNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes: []
+  ports:
+  - rid: 7145037027327606839
+  - rid: 7145037027327606840
+  - rid: 7145037027327606841
+  - rid: 7145037027327606842
+  started: 0
+  guid: 8b681fdcc19d1f24a968eb939acd42ad
+  position: {x: 0, y: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 7145037027327606839
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Input
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 1
+        connections: []
+    - rid: 7145037027327606840
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Condition
+          portType:
+            m_Name: Boolean
+            m_AssemblyQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606841
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: True
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606842
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: False
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+--- !u!114 &2759386868945767367
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61a7176aa4cc4f06b9e870ed00dc8c53, type: 3}
+  m_Name: Test Dialogue
+  m_EditorClassIdentifier: 
+  ID: 0
+  rootNode: {fileID: 5437040937665119855}
+  nodes:
+  - {fileID: 5437040937665119855}
+  - {fileID: 8342974875753984058}
+  showMinimap: 1
+  showBlackboard: 0
+  lastViewPos: {x: 829.7143, y: 372.57144, z: 0}
+  lastViewZoom: {x: 1, y: 1, z: 1}
+  manager: {fileID: 0}
+--- !u!114 &3086244444545453170
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61a7176aa4cc4f06b9e870ed00dc8c53, type: 3}
+  m_Name: SubDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue_System.DialogueContainer
+  ID: 1
+  rootNode: {fileID: -7614799825491107264}
+  nodes:
+  - {fileID: -7614799825491107264}
+  showMinimap: 0
+  showBlackboard: 0
+  lastViewPos: {x: 12, y: 17.714285, z: 0}
+  lastViewZoom: {x: 1, y: 1, z: 1}
+  manager: {fileID: 0}
+--- !u!114 &4668531477861412163
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 209f6dd98cfc421cba4bb6cadeced0d7, type: 3}
+  m_Name: BranchNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes:
+  - {fileID: -6491357557694722815}
+  - {fileID: -8782774672677055924}
+  ports:
+  - rid: 7145037027327606851
+  - rid: 7145037027327606852
+  - rid: 7145037027327606853
+  - rid: 7145037027327606854
+  started: 0
+  guid: 58bacb67b3f382949bcdc38619ad3166
+  position: {x: 0, y: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 7145037027327606851
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Input
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 1
+        connections: []
+    - rid: 7145037027327606852
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Condition
+          portType:
+            m_Name: Boolean
+            m_AssemblyQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606853
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: True
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606854
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: False
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+--- !u!114 &4761811311505941231
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: def2cc339ab14d0ab1bb540647374f1b, type: 3}
+  m_Name: EventNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes: []
+  ports:
+  - rid: 7145037027327606843
+  - rid: 7145037027327606844
+  - rid: 7145037027327606845
+  - rid: 7145037027327606846
+  - rid: 7145037027327606847
+  started: 0
+  guid: 00195ff7699519a469d08f02ba67a349
+  position: {x: 0, y: 0}
+  eventTime: 1
+  delayTime: 0
+  dialogueEvent: {fileID: 0}
+  _duration: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 7145037027327606843
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Input
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 1
+        connections: []
+    - rid: 7145037027327606844
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Time
+          portType:
+            m_Name: Single
+            m_AssemblyQualifiedName: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606845
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Delay Time
+          portType:
+            m_Name: Single
+            m_AssemblyQualifiedName: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606846
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Event
+          portType:
+            m_Name: DialogueEvent
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.DialogueEvent, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 7145037027327606847
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Output
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+--- !u!114 &5437040937665119855
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cce32d62fee447c2a0ee7234c04e6b49, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: 
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes: []
+  ports:
+  - rid: 8922254519554539811
+  started: 0
+  guid: 9452fa9d7b2226044bfaa31bc065fbec
+  position: {x: -206, y: -13}
+  references:
+    version: 2
+    RefIds:
+    - rid: 8922254519554539811
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 8342974875753984058}
+        port:
+          portName: Output
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: Output
+            portType:
+              m_Name: Flow
+              m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+                Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+              m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+                PublicKeyToken=null
+            direction: 1
+            capacity: 0
+          input:
+            portName: Input
+            portType:
+              m_Name: Flow
+              m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+                Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+              m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+                PublicKeyToken=null
+            direction: 0
+            capacity: 1
+--- !u!114 &8342974875753984058
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f31d0a69bb442be8b2a6f4b77666961, type: 3}
+  m_Name: DialogueNode
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue_System.Nodes.DialogueNode
+  state: 0
+  debugState: 0
+  container: {fileID: 2759386868945767367}
+  _initialized: 1
+  showPrivateData: 0
+  connectedNodes: []
+  ports:
+  - rid: 8922254519554539807
+  - rid: 8922254519554539808
+  - rid: 8922254519554539809
+  - rid: 8922254519554539810
+  started: 0
+  guid: 6a7f072100c5b2e458d426e262b1418c
+  position: {x: -34.857178, y: -13.142853}
+  key: SOLDIER_8
+  line: "El motivo por el que tantos errantes sacrificaron sus vidas por encontrar.
+    El motivo por el que cualquiera dentro de estos muros alguna vez se encontr\xF3
+    aqu\xED. Si le preguntaras a cualquiera que haya o\xEDdo hablar de ello, recibir\xEDas
+    una respuesta similar de todos; si le preguntaras a cualquiera que lo haya buscado,
+    no recibir\xEDas respuestas; pero me lo has preguntado a m\xED, y mi respuesta
+    es que es algo mejor mantenerse alejado. Sigue tu objetivo en este lugar, pero
+    nunca se te ocurra acercarte a esa antena en el bosque y, en cuanto tu prop\xF3sito
+    aqu\xED est\xE9 cumplido, deja estos Muros por completo."
+  character: {fileID: 0}
+  isBark: 0
+  choices: []
+  lineRead: 0
+  isChoice: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 8922254519554539807
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Input
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 1
+        connections:
+        - node: {fileID: 5437040937665119855}
+          port:
+            portName: Input
+            portType:
+              m_Name: Flow
+              m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+                Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+              m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+                PublicKeyToken=null
+            direction: 0
+            capacity: 1
+          connectionEdge:
+            output:
+              portName: Output
+              portType:
+                m_Name: Flow
+                m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+                  Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+                m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+                  PublicKeyToken=null
+              direction: 1
+              capacity: 0
+            input:
+              portName: Input
+              portType:
+                m_Name: Flow
+                m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+                  Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+                m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+                  PublicKeyToken=null
+              direction: 0
+              capacity: 1
+    - rid: 8922254519554539808
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Character
+          portType:
+            m_Name: Character
+            m_AssemblyQualifiedName: Dialogue_System.Character, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 8922254519554539809
+      type: {class: SingleConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        node: {fileID: 0}
+        port:
+          portName: Dialogue
+          portType:
+            m_Name: String
+            m_AssemblyQualifiedName: System.String, mscorlib, Version=4.0.0.0, Culture=neutral,
+              PublicKeyToken=b77a5c561934e089
+            m_AssemblyName: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          direction: 0
+          capacity: 0
+        connectionEdge:
+          output:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+          input:
+            portName: 
+            portType:
+              m_Name: 
+              m_AssemblyQualifiedName: 
+              m_AssemblyName: 
+            direction: 0
+            capacity: 0
+    - rid: 8922254519554539810
+      type: {class: MultiConnection, ns: Dialogue_System.Nodes, asm: Assembly-CSharp}
+      data:
+        sharedPort:
+          portName: Output
+          portType:
+            m_Name: Flow
+            m_AssemblyQualifiedName: Dialogue_System.Nodes.Flow, Assembly-CSharp,
+              Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+            m_AssemblyName: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+          direction: 1
+          capacity: 1
+        connections: []

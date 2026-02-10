@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/_Development/0%20-%20Scripts/DialogueTreeSystem/Editor/Windows/DialogueSystemWindow.uss?fileID=7433441132597879392&amp;guid=e65ee73cc7d202748ae4a27b536c0374&amp;type=3#DialogueSystemWindow" />
+    <uie:Toolbar style="height: 25px; flex-wrap: nowrap; flex-direction: row; align-items: flex-start; justify-content: space-between;">
+        <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); align-self: stretch; justify-content: space-around; align-items: auto; width: 183px; flex-shrink: 1; min-width: 50px; max-width: 400px; overflow: hidden; visibility: visible; flex-wrap: nowrap; flex-basis: auto; -unity-text-align: middle-left; white-space: normal; text-overflow: clip;">
+            <uie:ObjectField name="DatabaseField" style="align-self: flex-start; justify-content: space-around; align-items: stretch; flex-direction: row; flex-wrap: nowrap; max-width: 400px; min-width: auto;" />
+        </ui:VisualElement>
+        <ui:EnumField type="GameLanguages, Assembly-CSharp" value="En" focusable="false" label="Game Language" name="GameLanguage" style="width: 168px; flex-shrink: 1;" />
+    </uie:Toolbar>
+    <ui:VisualElement name="spacer" style="flex-grow: 1; background-color: rgb(35, 35, 35); max-height: 2.5px; color: rgba(0, 0, 0, 0); -unity-background-image-tint-color: rgba(0, 0, 0, 0); flex-direction: column; align-items: flex-start;" />
+    <ui:VisualElement name="DialogueView" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); display: flex;">
+        <uie:Toolbar style="height: auto; background-color: rgb(37, 37, 37); justify-content: space-between; align-self: auto; align-items: stretch; white-space: normal;">
+            <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-direction: row; align-self: center; justify-content: flex-start; flex-basis: auto; flex-shrink: 0; align-items: auto; flex-wrap: nowrap;">
+                <ui:VisualElement style="height: 21px; position: relative; opacity: 1; display: flex; visibility: visible; overflow: visible; align-items: stretch; justify-content: flex-start; flex-direction: row;">
+                    <ui:VisualElement style="flex-shrink: 1; max-width: 3px; width: 3px; background-color: rgb(37, 37, 37); height: 21px;" />
+                    <ui:TextField picking-mode="Ignore" value="Dialogue Title" name="DialogueTitle" hide-mobile-input="false" auto-correction="false" multiline="false" is-delayed="false" readonly="false" password="false" focusable="true" style="align-self: auto; max-width: 150px; text-overflow: clip; white-space: nowrap;" />
+                </ui:VisualElement>
+                <uie:ToolbarSpacer />
+                <uie:ToolbarSpacer />
+                <uie:ToolbarMenu display-tooltip-when-elided="true" text="Dialogues" focusable="true" style="min-width: 100px; align-items: stretch; -unity-text-align: middle-center; white-space: normal; flex-direction: row; justify-content: center; align-self: center; text-overflow: clip;" />
+                <uie:ToolbarButton text="＋" display-tooltip-when-elided="true" name="AddDialogue" style="-unity-text-align: middle-center; white-space: nowrap; max-height: 15px; justify-content: center; align-items: center; -unity-font-style: bold; font-size: 10px; width: auto; flex-direction: row; flex-wrap: nowrap; align-self: center; flex-grow: 1; flex-shrink: 1; min-width: auto; height: auto; text-overflow: ellipsis; -unity-font: initial; max-width: 15px; letter-spacing: 0; border-left-width: 0; border-right-width: 0; translate: 1px 0;" />
+                <uie:ToolbarSpacer />
+                <uie:ToolbarButton text="Return to parent" display-tooltip-when-elided="true" enable-rich-text="true" name="SubdialogueButton" style="align-self: center; max-height: 15px;" />
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); flex-direction: row-reverse; align-items: center; justify-content: flex-start; align-self: center;">
+                <uie:ToolbarButton text="Delete Dialogue" display-tooltip-when-elided="true" name="DeleteDialogue" style="-unity-text-align: middle-left; white-space: nowrap;" />
+                <uie:ToolbarToggle focusable="false" label="Show Minimap" name="Minimap" value="false" style="justify-content: flex-end; align-self: stretch; -unity-text-align: upper-center; align-items: auto; max-width: none; white-space: normal; text-overflow: clip; -unity-font-style: normal; padding-left: 0; padding-right: 0; padding-top: 0; padding-bottom: 0; margin-left: 0; margin-right: 5px; margin-top: 0; margin-bottom: 0;" />
+            </ui:VisualElement>
+        </uie:Toolbar>
+        <ui:VisualElement style="flex-grow: 1; background-color: rgb(35, 35, 35); max-height: 2.5px; color: rgba(0, 0, 0, 0); -unity-background-image-tint-color: rgba(0, 0, 0, 0); flex-direction: column; align-items: flex-start;" />
+        <Dialogue_System.Editor.Windows.DialogueView focusable="true" style="flex-grow: 1;">
+            <ui:VisualElement text="Toggle Minimap" />
+        </Dialogue_System.Editor.Windows.DialogueView>
+    </ui:VisualElement>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); display: none;" />
+    <ui:VisualElement name="spacer" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); display: none;" />
+</ui:UXML>
